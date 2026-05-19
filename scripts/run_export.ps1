@@ -1,0 +1,1 @@
+python C:\BIZAGI_AUTOMATION\scripts\export_svg.py
