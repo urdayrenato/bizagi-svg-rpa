@@ -1,8 +1,8 @@
 {
-    "total_diagrams": 6,
+    "total_diagrams": 5,
     "tab_start_x": 90,
     "tab_y": 69,
-    "tab_spacing": 23,
+    "tab_spacing": 40,
     "export_button_x": 218,
     "export_button_y": 14,
     "wait_after_export": 5
